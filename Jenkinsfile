@@ -29,7 +29,7 @@ pipeline    {
                 bat "dotnet publish --no-restore --configuration Release --output .\\publish"
             }
         }
-    },
+    }
     post    {
         success {
             echo "Build, Test and Publish stages completed successfully"
