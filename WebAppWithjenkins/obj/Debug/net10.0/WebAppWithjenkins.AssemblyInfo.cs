@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebAppWithjenkins")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+feeaec72e4e3409638cb7be174811f9f5240d438")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebAppWithjenkins")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebAppWithjenkins")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

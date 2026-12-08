@@ -30,7 +30,6 @@ E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0
 E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\scopedcss\bundle\WebAppWithjenkins.styles.css
 E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\scopedcss\projectbundle\WebAppWithjenkins.bundle.scp.css
 E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\compressed\aardblsunw-{0}-tchfgznwy8-tchfgznwy8.gz
-E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\compressed\7m0tej8ia4-{0}-yta9km0sjc-yta9km0sjc.gz
 E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\compressed\kkfuk9qnvz-{0}-b9sayid5wm-b9sayid5wm.gz
 E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\compressed\iqwtrikq0u-{0}-61n19gt1b8-61n19gt1b8.gz
 E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\compressed\4qpn2dlmd7-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
@@ -109,3 +108,5 @@ E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0
 E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\WebAppWithjenkins.genruntimeconfig.cache
 E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\ref\WebAppWithjenkins.dll
 E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\WebAppWi.1708219F.Up2Date
+E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\WebAppWithjenkins.sourcelink.json
+E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Debug\net10.0\compressed\7m0tej8ia4-{0}-0j1rds898x-0j1rds898x.gz
