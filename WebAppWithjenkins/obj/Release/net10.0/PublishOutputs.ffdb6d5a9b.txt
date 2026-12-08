@@ -1,0 +1,7 @@
+E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Release\net10.0\PubTmp\Out\WebAppWithjenkins.exe
+E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Release\net10.0\PubTmp\Out\appsettings.Development.json
+E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Release\net10.0\PubTmp\Out\appsettings.json
+E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Release\net10.0\PubTmp\Out\WebAppWithjenkins.dll
+E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Release\net10.0\PubTmp\Out\WebAppWithjenkins.deps.json
+E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Release\net10.0\PubTmp\Out\WebAppWithjenkins.runtimeconfig.json
+E:\Dot Net Projects\CSharp\WebAppWithjenkins\WebAppWithjenkins\obj\Release\net10.0\PubTmp\Out\WebAppWithjenkins.pdb
